@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Princess ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="music" loop>
+    <source src="forever.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Login Page -->
+<div id="loginPage" class="page active">
+
+    <div class="login-box">
+        <h1>❤️ Secret Love ❤️</h1>
+        <p>Only one person can enter...</p>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Username">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password">
+
+        <button onclick="login()">
+            Enter
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+
+</div>
+
+<!-- Welcome Page -->
+<div id="page1" class="page">
+
+    <div class="overlay">
+
+        <h1>Hi Princess ❤️</h1>
+
+        <p id="typing"></p>
+
+        <button onclick="nextPage(2)">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Reasons -->
+<div id="page2" class="page">
+
+    <div class="card">
+
+        <h1>Why You? ❤️</h1>
+
+        <ul>
+            <li>You make my days brighter.</li>
+            <li>You make me smile for no reason.</li>
+            <li>You became my favorite person.</li>
+            <li>You feel like home.</li>
+        </ul>
+
+        <button onclick="nextPage(3)">
+            One More Thing...
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Fun Page -->
+<div id="page3" class="page">
+
+    <div class="card">
+
+        <h1>Quick Question 😂</h1>
+
+        <h2>Who is the cutest?</h2>
+
+        <button onclick="nextPage(4)">
+            You ❤️
+        </button>
+
+        <button onclick="nextPage(4)">
+            Still You ❤️
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Proposal -->
+<div id="page4" class="page">
+
+    <div class="proposal">
+
+        <h1>From the moment I met you...</h1>
+
+        <h2>I knew you were special ❤️</h2>
+
+        <h1>Will You Be My Girlfriend?</h1>
+
+        <div class="buttons">
+
+            <button onclick="yesClicked()">
+                YES ❤️
+            </button>
+
+            <button id="noBtn">
+                NO 😅
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Celebration -->
+<div id="page5" class="page">
+
+    <div class="celebrate">
+
+        <h1>🎉 YAAAY!! 🎉</h1>
+
+        <h2>I knew you'd say YES ❤️</h2>
+
+        <p>
+            Thank you for making my life beautiful.
+            This is only the beginning of our story.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,392 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:#000;
+}
+
+/* Pages */
+
+.page{
+    position:absolute;
+    inset:0;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+        linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+        url("princess.jpg") center/cover no-repeat;
+    animation:fade .8s;
+}
+
+.page.active{
+    display:flex;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:scale(1.03);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/* Login */
+
+.login-box{
+
+    width:360px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    backdrop-filter:blur(15px);
+
+    background:rgba(255,255,255,.12);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    color:white;
+
+    box-shadow:0 0 35px rgba(255,105,180,.4);
+
+}
+
+.login-box h1{
+
+    margin-bottom:15px;
+
+    color:#ff69b4;
+
+}
+
+.login-box p{
+
+    margin-bottom:20px;
+
+}
+
+.login-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:10px 0;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+.login-box button{
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ff4f9a;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.login-box button:hover{
+
+    transform:scale(1.05);
+
+    background:#ff1f79;
+
+}
+
+/* Overlay */
+
+.overlay{
+
+    max-width:700px;
+
+    padding:40px;
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(0,0,0,.35);
+
+    border-radius:25px;
+
+    color:white;
+
+}
+
+.overlay h1{
+
+    font-size:60px;
+
+    color:#ff80bf;
+
+}
+
+.overlay p{
+
+    margin:30px 0;
+
+    font-size:24px;
+
+    min-height:70px;
+
+}
+
+/* Cards */
+
+.card{
+
+    width:80%;
+
+    max-width:700px;
+
+    padding:40px;
+
+    color:white;
+
+    border-radius:25px;
+
+    backdrop-filter:blur(15px);
+
+    background:rgba(255,255,255,.12);
+
+}
+
+.card h1{
+
+    color:#ff80bf;
+
+    margin-bottom:30px;
+
+}
+
+.card ul{
+
+    list-style:none;
+
+}
+
+.card li{
+
+    margin:18px 0;
+
+    font-size:22px;
+
+}
+
+/* Proposal */
+
+.proposal{
+
+    color:white;
+
+}
+
+.proposal h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.proposal h2{
+
+    margin-bottom:40px;
+
+    color:#ff80bf;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+/* Buttons */
+
+button{
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff4f9a;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+    background:#ff1f79;
+
+}
+
+/* Celebration */
+
+.celebrate{
+
+    color:white;
+
+    padding:40px;
+
+}
+
+.celebrate h1{
+
+    font-size:70px;
+
+    color:#ff69b4;
+
+}
+
+.celebrate h2{
+
+    margin:20px 0;
+
+    font-size:40px;
+
+}
+
+.celebrate p{
+
+    max-width:700px;
+
+    font-size:22px;
+
+    margin:auto;
+
+}
+
+/* Floating Hearts */
+
+body::before{
+
+    content:"❤️ ❤️ 💕 💖 💘 💝";
+
+    position:fixed;
+
+    top:-100px;
+
+    left:0;
+
+    width:100%;
+
+    font-size:35px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    animation:hearts 10s linear infinite;
+
+    pointer-events:none;
+
+}
+
+@keyframes hearts{
+
+    from{
+
+        transform:translateY(-120px);
+
+    }
+
+    to{
+
+        transform:translateY(120vh);
+
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.overlay h1,
+.proposal h1,
+.celebrate h1{
+
+font-size:38px;
+
+}
+
+.overlay p,
+.card li,
+.celebrate p{
+
+font-size:18px;
+
+}
+
+.login-box{
+
+width:90%;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+}
